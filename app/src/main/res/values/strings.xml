@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">talktalk</string>
+    <string name="gain_down" translatable="false">−</string>
+    <string name="gain_up" translatable="false">+</string>
+</resources>

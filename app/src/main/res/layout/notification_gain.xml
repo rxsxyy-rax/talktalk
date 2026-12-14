@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The amplifier gain in the notification, as a stepped slider. Notifications can't hold a real
+  slider, so each step is a tappable segment, with − and + on either side for 1 dB steps.
+  BoostService fills in the label, the segments and what each tap does.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/gain_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="64dp"
+        android:maxLines="1"
+        android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" />
+
+    <TextView
+        android:id="@+id/gain_down"
+        android:layout_width="36dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="@string/gain_down"
+        android:textAppearance="@android:style/TextAppearance.Material.Notification.Title"
+        android:textSize="22sp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <ImageView android:id="@+id/step1" style="@style/NotificationGainStep" />
+        <ImageView android:id="@+id/step2" style="@style/NotificationGainStep" />
+        <ImageView android:id="@+id/step3" style="@style/NotificationGainStep" />
+        <ImageView android:id="@+id/step4" style="@style/NotificationGainStep" />
+        <ImageView android:id="@+id/step5" style="@style/NotificationGainStep" />
+        <ImageView android:id="@+id/step6" style="@style/NotificationGainStep" />
+        <ImageView android:id="@+id/step7" style="@style/NotificationGainStep" />
+        <ImageView android:id="@+id/step8" style="@style/NotificationGainStep" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/gain_up"
+        android:layout_width="36dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:text="@string/gain_up"
+        android:textAppearance="@android:style/TextAppearance.Material.Notification.Title"
+        android:textSize="22sp" />
+</LinearLayout>

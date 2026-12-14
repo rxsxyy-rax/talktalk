@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- The lime window background also colors the launch screen, so the app opens straight on lime. -->
+    <style name="Theme.Talktalk" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/brat</item>
+    </style>
+
+    <!-- One tappable step of the notification's gain slider; the padding makes the gaps between steps. -->
+    <style name="NotificationGainStep">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:paddingStart">2dp</item>
+        <item name="android:paddingEnd">2dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:scaleType">fitXY</item>
+        <item name="android:src">@drawable/notification_step_off</item>
+    </style>
+</resources>

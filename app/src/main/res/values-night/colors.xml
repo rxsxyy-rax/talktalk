@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The notification's gain slider on a dark notification shade: the cover's lime. -->
+    <color name="notification_step_on">@color/brat</color>
+    <color name="notification_step_off">#40FFFFFF</color>
+</resources>
