@@ -387,6 +387,14 @@ fun VolumeScreen(modifier: Modifier = Modifier) {
             style = MaterialTheme.typography.bodySmall,
         )
         Spacer(Modifier.weight(1f))
+        // After the last weighted spacer, so it sits in the bottom-right corner when everything
+        // fits on screen, and at the end of the content when the screen scrolls.
+        Spacer(Modifier.height(24.dp))
+        Text(
+            "rax  ·  version ${BuildConfig.VERSION_NAME}",
+            style = MaterialTheme.typography.bodySmall,
+            modifier = Modifier.align(Alignment.End),
+        )
     }
 }
 
